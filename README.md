@@ -2,7 +2,16 @@
 
 A highly aesthetic, deeply customized, and autonomous theme for Obsidian, heavily inspired by Nord and Aurora color palettes, designed for pristine organization, cool frosty aesthetics, and zero external dependency management.
 
-## 🚀 Version 1.1.0 Highlights
+## 🚀 Version 1.2.0 Highlights
+
+**Deep Polar Night & Adaptive Hierarchy Engine**
+- **Deep Polar Night Luminance**: Recalibrated dark-mode surfaces (`#1b2029` editor, `#141820` sidebar, `#11151c` ribbon/frame) to calm, low-brightness dark tones while preserving the pure cold Arctic Nord hue (`~218°–222°`).
+- **Sharp, Compact Left Navigation**: Tightened file explorer row spacing (`2px` vertical padding, compact nested indents), `1px` hairline dividers and category-tinted indentation guides, and crisp `0px` sharp corners across all left-pane elements.
+- **Snappy Micro-Animations**: Lightweight `120ms–130ms` transitions (`cubic-bezier(0, 0.55, 0.45, 1)`) for hover, active states, and folder expansion.
+- **Folder 11 Support**: Added dedicated Cerulean Maid Azure (`204°`) bold styling for `11 Blue-haired Servant Girl Room`.
+- **Adaptive Non-Collapsing Gradient Engine**: Replaced the fixed 25-item linear ramp with a `:has()` density-aware, headroom-clamped HSL gradient engine supporting up to 250 items per folder linearly plus an infinite cyclic triangle-wave fallback beyond 250 — eliminating whiteout clipping in large folders such as `10 Web of Desires/Sessions`.
+
+## ❄️ Version 1.1.0 Highlights
 
 **Major Refactor & Paradigm Shift**
 - **Autonomous & Standalone**: We have officially removed the dependency on the `Style Settings` plugin! The theme is now fully self-contained. No more wrestling with complicated snippet toggles or external UI configurations.
@@ -26,6 +35,7 @@ The theme is built around a structured hierarchy of primary and secondary folder
 - **Primary Folder 08** — Polar Slate Mist
 - **Primary Folder 09** — Deep Sea Sapphire (`#5e81ac`)
 - **Primary Folder 10** — Lunar Frost Amethyst (`#b48ead`)
+- **Primary Folder 11** — Cerulean Maid Azure (Iris / DeepSeek Vessel)
 
 **Why this structure?**
 By mapping colors to a sequenced primary/secondary folder architecture, your vault naturally encourages a clean, root-level directory design. This predictability is ideal for version control:
