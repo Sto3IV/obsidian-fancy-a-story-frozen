@@ -4,6 +4,16 @@ A highly aesthetic, deeply customized, and autonomous theme for Obsidian, heavil
 
 ![Frozen Kingdom Preview](screenshot.png)
 
+## ❄️ Version 1.2.1 Highlights (`Obsidian 1.16.0+`)
+
+**Obsidian 1.16 Native Controls, Nord Aurora Highlights & Pele Diagram Engine**
+- **6-Color Nord Aurora Highlights**: Full support for Obsidian's multi-color highlight syntax (`==🔴 red==`, `==🟠 orange==`, `==🟡 yellow==`, `==🟢 green==`, `==🔵 blue==`, `==🟣 purple==` and default `==amber==`) across Reading View, Live Preview, Source Mode, interactive color-swatch widgets, and `==` autocomplete popups — all 14 Dark/Light pairs calibrated to strict **WCAG AAA** contrast (`7.10:1 – 9.82:1`).
+- **Calibrated Pele Diagram Engine**: Native `--mermaid-*` and `--pele-*` tokens tuned for `Deep Polar Night` and `Frozen Ice` (`#7c97b3` steel-frost connectors instead of harsh white lines, elevated `#222936` node surfaces, 8-series Nord Frost/Aurora chart palette, and frosted glass `.pele-zoom` toolbar controls).
+- **Monolithic Segmented `.stepper` Controls**: Eliminated overlapping borders on Obsidian 1.16's numeric stepper buttons (`Font size` `−` / `+`), unifying them into a crisp, single-capsule control with a centered `1px` frost hairline divider.
+- **Strict Version Routing (`versions.json`)**:
+  - `Frozen Kingdom v1.2.1` → **Obsidian `1.16.0+`** (`minAppVersion: "1.16.0"`)
+  - `Frozen Kingdom v1.2.0` → **Obsidian `1.15.1 – 1.15.x`** (`versions.json` fallback)
+
 ## 🚀 Version 1.2.0 Highlights
 
 **Deep Polar Night & Adaptive Hierarchy Engine**
