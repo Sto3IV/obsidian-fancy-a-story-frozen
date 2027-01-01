@@ -1,70 +1,105 @@
-# ❄️ Frozen Kingdom Obsidian Theme
+# Frozen Kingdom
 
-A highly aesthetic, deeply customized, and autonomous theme for Obsidian, heavily inspired by Nord and Aurora color palettes, designed for pristine organization, cool frosty aesthetics, and zero external dependency management.
+> *A quiet Nordic sanctuary for long hours of reading, worldbuilding, and deep thought — crafted to rest the eyes at midnight and turn your vault into a self-organizing winter library.*
 
-![Frozen Kingdom Preview](screenshot.png)
-
-## ❄️ Version 1.2.1 Highlights (`Obsidian 1.16.0+`)
-
-**Obsidian 1.16 Native Controls, Nord Aurora Highlights & Pele Diagram Engine**
-- **6-Color Nord Aurora Highlights**: Full support for Obsidian's multi-color highlight syntax (`==🔴 red==`, `==🟠 orange==`, `==🟡 yellow==`, `==🟢 green==`, `==🔵 blue==`, `==🟣 purple==` and default `==amber==`) across Reading View, Live Preview, Source Mode, interactive color-swatch widgets, and `==` autocomplete popups — all 14 Dark/Light pairs calibrated to strict **WCAG AAA** contrast (`7.10:1 – 9.82:1`).
-- **Calibrated Pele Diagram Engine**: Native `--mermaid-*` and `--pele-*` tokens tuned for `Deep Polar Night` and `Frozen Ice` (`#7c97b3` steel-frost connectors instead of harsh white lines, elevated `#222936` node surfaces, 8-series Nord Frost/Aurora chart palette, and frosted glass `.pele-zoom` toolbar controls).
-- **Monolithic Segmented `.stepper` Controls**: Eliminated overlapping borders on Obsidian 1.16's numeric stepper buttons (`Font size` `−` / `+`), unifying them into a crisp, single-capsule control with a centered `1px` frost hairline divider.
-- **Strict Version Routing (`versions.json`)**:
-  - `Frozen Kingdom v1.2.1` → **Obsidian `1.16.0+`** (`minAppVersion: "1.16.0"`)
-  - `Frozen Kingdom v1.2.0` → **Obsidian `1.15.1 – 1.15.x`** (`versions.json` fallback)
-
-## 🚀 Version 1.2.0 Highlights
-
-**Deep Polar Night & Adaptive Hierarchy Engine**
-- **Deep Polar Night Luminance**: Recalibrated dark-mode surfaces (`#1b2029` editor, `#141820` sidebar, `#11151c` ribbon/frame) to calm, low-brightness dark tones while preserving the pure cold Arctic Nord hue (`~218°–222°`).
-- **Sharp, Compact Left Navigation**: Tightened file explorer row spacing (`2px` vertical padding, compact nested indents), `1px` hairline dividers and category-tinted indentation guides, and crisp `0px` sharp corners across all left-pane elements.
-- **Snappy Micro-Animations**: Lightweight `120ms–130ms` transitions (`cubic-bezier(0, 0.55, 0.45, 1)`) for hover, active states, and folder expansion.
-- **Adaptive Non-Collapsing Gradient Engine**: Replaced the fixed 25-item linear ramp with a `:has()` density-aware, headroom-clamped HSL gradient engine supporting up to 250 items per folder linearly plus an infinite cyclic triangle-wave fallback beyond 250 — eliminating whiteout clipping in large archive folders.
-
-## ❄️ Version 1.1.0 Highlights
-
-**Major Refactor & Paradigm Shift**
-- **Autonomous & Standalone**: We have officially removed the dependency on the `Style Settings` plugin! The theme is now fully self-contained. No more wrestling with complicated snippet toggles or external UI configurations.
-- **Thematic Nord / Aurora Hierarchy**: The file explorer is now a self-organizing rainbow of cold Nord and Aurora tones. The theme automatically targets root and level-2 folders and paints their subtree in beautifully balanced, frosty palettes (Arctic Cyan, Lunar Orchid, Pine Sage, Frost Amber, etc.).
-- **Stepped Lightness Gradients (Depth Perception)**: Nested subfolders are no longer a flat list. Every time you descend a level in the hierarchy, the subfolders increment in lightness, naturally guiding the eye down the tree.
-- **Total `Iconic` Plugin Integration**: Custom folder and file icons rendered by the `Iconic` plugin now flawlessly inherit the color and brightness shifts of the folders they reside in. Perfect visual harmony.
-
-### 🎨 Git-Optimized Dynamic Palette Mapping
-
-The theme is built around a structured hierarchy of primary and secondary folders, automatically assigning distinct, carefully curated colors based on their sequential order. This creates a visually intuitive and atmospheric vault structure that integrates flawlessly with the **Obsidian Git** plugin:
-
-- **Root / Default** — Pure Nord Frost Ice (`#88c0d0`)
-- **Primary Folder 00** — Frost-tempered Amber
-- **Primary Folder 01** — Nord Aurora Cold Rose
-- **Primary Folder 02** — Glacial Arctic Cyan
-- **Primary Folder 03** — Glacial Pine & Sage
-- **Primary Folder 04** — Nord Frost Topaz
-- **Primary Folder 05** — Synthetic Ice-Violet
-- **Primary Folder 06** — Aurora Copper Terracotta
-- **Primary Folder 07** — Arctic Water Blue (`#81a1c1`)
-- **Primary Folder 08** — Polar Slate Mist
-- **Primary Folder 09** — Deep Sea Sapphire (`#5e81ac`)
-- **Primary Folder 10** — Lunar Frost Amethyst (`#b48ead`)
-
-**Why this structure?**
-By mapping colors to a sequenced primary/secondary folder architecture, your vault naturally encourages a clean, root-level directory design. This predictability is ideal for version control:
-- **Clean Commits:** It prevents root-level clutter by isolating knowledge domains into distinct top-level directories (`00`, `01`, `02`, etc.).
-- **Effortless `.gitignore` Management:** You can easily ignore specific secondary or primary folders without complex wildcard rules.
-- **Visual Branching:** The distinct color palette helps you instantly identify which "knowledge branch" you are currently navigating, reducing friction when staging files for Git.
-
-## 🛠 Features
-
-- **No CSS Snippets Required:** The folder styling is injected directly into `theme.css`.
-- **Interactive States:** Hover and Active states on files ignite specific saturation and luminosity changes, making selection unambiguous and satisfying.
-
-## 📥 Installation
-
-1. Create a `Frozen Kingdom` folder in `.obsidian/themes/`.
-2. Drop `theme.css` and `manifest.json` into this folder.
-3. Select **Frozen Kingdom** from your Obsidian settings.
-4. Enjoy the frost!
+![Frozen Kingdom — Deep Polar Night and Frozen Ice](screenshot.png)
 
 ---
 
-*Architected by Sto3IV & Ranni*
+## Enter a Quieter Workspace
+
+Most notes are written either late at night or early in the morning — hours when stark white screens sting tired eyes, pitch-black OLED backgrounds blur bright letters into halation, and a growing sidebar slowly turns into a flat grey wall where every folder looks the same.
+
+**Frozen Kingdom** brings the calm atmosphere of a lantern-lit northern study to **Obsidian**:
+
+- **Deep Polar Night (Dark Mode)** replaces harsh black contrast with soft slate twilight (`#1b2029` page, `#141820` navigation), letting you read and write for hours without eye strain.
+- **Frozen Ice (Light Mode)** bathes your notes in diffused winter daylight (`#eceff4` page, `#e7ecf3` navigation) — crisp, airy, and free of blinding glare.
+- **Spatial Color Memory** quietly paints your primary shelves in twelve balanced Arctic and Aurora tones the moment you number them, so your peripheral vision always knows where you are before you even read a folder title.
+
+| Everyday Vault Fatigue | The Quiet of Frozen Kingdom |
+| :--- | :--- |
+| **A grey wall of identical folders** where every project blends together | **Twelve distinct Arctic & Aurora shelves** recognized instantly at a glance |
+| **Hours lost inside `Style Settings`** tuning fragile CSS snippets | **Works immediately out of the box** — zero configuration plugins required |
+| **Losing your sense of place** inside deeply nested archives | **Gentle depth gradients** shift folder and note lightness as you step deeper |
+| **Harsh neon markers & jarring white diagrams** breaking reading flow | **Soft Aurora ink highlights** and **frosted diagrams** tuned to calm book contrast |
+
+---
+
+## I. A Living Library That Organizes Itself
+
+![Twelve Enchanted Shelves and Automatic Subfolder Depth](assets/showcase_shelves.png)
+
+Instead of asking you to color-pick folders one by one, **Frozen Kingdom** responds naturally to a clean numbered shelf structure (`00` through `11`) — whether your shelves live directly at the vault root or inside a parent `Library` folder:
+
+1. **Twelve Enchanted Wings** — Prefixing any top shelf with `00 ` to `11 ` assigns its entire wing a calm, recognizable hue — from warm *Frost Amber* and *Hearth Copper* to *Winterglass Sage*, *Twilight Violet*, and *Starlight Cerulean*.
+2. **Effortless Depth Perception** — As you open chapters and sub-wings (`Level 3`, `Level 4`, and nested scrolls), lightness and saturation shift smoothly along a non-collapsing curve. Even archives holding hundreds of notes stay balanced and legible without ever washing out to white.
+3. **Seamless `Iconic` Harmony** — If you decorate folders or notes with the **Iconic** community plugin, every custom icon automatically absorbs the exact hue and depth of the shelf it belongs to.
+
+### The Twelve Library Shelves
+
+| Prefix | Example Fantasy Shelf | Arctic & Aurora Tone | Mood & Suggested Domain |
+| :---: | :--- | :--- | :--- |
+| **`00`** | `00 Uncharted Curiosities` | **Frost-Tempered Amber** | Fleeting sparks, inbox clippings, and newly discovered curiosities |
+| **`01`** | `01 Masquerade Ballads` | **Dawn Frost Rose** | Personal journals, reflections, character studies, and memoirs |
+| **`02`** | `02 Chronicles of the Polar Mist` | **Glacial Arctic Cyan** | Core research, active manuscripts, and architectural blueprints |
+| **`03`** | `03 Winterglass Herbarium` | **Winterglass Pine & Sage** | Creative drafts, botany of ideas, worldbuilding, and prose |
+| **`04`** | `04 Guilds of the North` | **Northern Sun Topaz** | People, fellowships, correspondence, and collaborative notes |
+| **`05`** | `05 Astral Grimoires` | **Twilight Ice-Violet** | Philosophy, experiments, study notes, and quiet inquiries |
+| **`06`** | `06 Shelf of Lost Fables` | **Hearth Copper Terracotta** | Handbooks, reading Companions, folklore, and evergreen guides |
+| **`07`** | `07 Clockwork Bestiary` | **Arctic Water Blue** | Workflows, automations, craft systems, and recurring rituals |
+| **`08`** | `08 Reliquary of Echoes` | **Polar Slate Mist** | Media galleries, visual references, and sealed winter archives |
+| **`09`** | `09 Citadel Archives` | **Deep Sea Sapphire** | Templates, structural foundations, and long-term knowledge maps |
+| **`10`** | `10 Starlight Alchemy` | **Lunar Frost Amethyst** | Connected concept graphs, syntheses, and starlit inspirations |
+| **`11`** | `11 Tales by the Hearth` | **Starlight Cerulean** | Fireside stories, gentle side quests, and quiet evening reading |
+
+> *Prefer unnumbered folders?* Root folders and loose notes automatically settle into classic **Nord Frost Ice** (`#88c0d0`) and calm polar slate, keeping every vault harmonious even without numbered prefixes.
+
+---
+
+## II. Soft Aurora Ink, Quiet Parchment & Native Clarity
+
+![Seven Nord Aurora Highlights and Frosted Diagrams](assets/showcase_highlights.png)
+
+Every surface inside the reading and editing pane is shaped to keep your focus on the page rather than the interface:
+
+- **Seven Nord Aurora Ink Highlights** — Full support for Obsidian's multi-color highlight palette (`==default==` Frost Amber, plus Dawn Rose, Hearth Copper, Northern Topaz, Winterglass Sage, Glacial Water, and Lunar Amethyst). Every shade is balanced to strict **WCAG AAA** readability (`7.1:1 – 9.8:1`) in both Dark and Light modes, giving important passages the warmth of book ink rather than fluorescent glare.
+- **Subtle Tactile Warmth** — A faint parchment grain, a barely perceptible coffee-cup ring tucked beneath the navigation tree, and distraction-free `0px` sharp geometry along the left dock give your digital notebook the grounded feel of a real desk.
+- **Frosted Diagrams & Crisp Native Controls** — Built-in **Mermaid / Pele** flowcharts blend straight into the page with steel-frost connectors (`#7c97b3`), elevated slate cards, and translucent zoom controls, alongside clean monolithic numeric steppers and frost-rimmed **Obsidian 1.16.2** Community Theme & Plugin cards.
+
+---
+
+## III. Begin in Under a Minute
+
+### From Obsidian's Built-In Theme Store
+
+1. Open **Settings → Appearance → Themes** and click **Manage**.
+2. Search for **Frozen Kingdom** and click **Install and use**.
+3. Switch freely between **Dark** (*Deep Polar Night*) and **Light** (*Frozen Ice*) under **Appearance → Base color scheme** whenever the light outside your window changes.
+
+### Optional Companions
+
+- **Iconic Plugin** — Assign custom icons to any folder or note; Frozen Kingdom automatically tints both minimal and sidekick icons to match each shelf's gradient.
+- **Obsidian Git** — Numbered top-level shelves (`00` – `11`) keep commits tidy, isolate domains cleanly, and make `.gitignore` rules effortless to read.
+
+---
+
+## Compatibility & Recent Updates
+
+Frozen Kingdom automatically delivers the right stylesheet for your version of Obsidian via `versions.json`:
+
+| Theme Release | Target Obsidian Version | Notes |
+| :---: | :---: | :--- |
+| **`v1.2.3`** | **Obsidian `1.16.2+` & `1.16.3` Catalyst** | Full support for both public `1.16.2` and `1.16.3+` Catalyst builds — embedded Settings Community pages, dual-mode `Iconic` tinting, and universal `00`–`11` shelf matching |
+| **`v1.2.2`** | **Obsidian `1.16.0 – 1.16.1`** | Automatic fallback with Nord Aurora multi-color highlights, frosted Pele diagrams, and zero-`:has()` fast selector engine |
+| **`v1.2.0`** | **Obsidian `1.15.1 – 1.15.x`** | Automatic fallback with Deep Polar Night surfaces and adaptive 250-item folder gradients |
+
+### What's New in `v1.2.3`
+
+- **Public `1.16.2` & `1.16.3+` Catalyst Ready** — Verified across both the public `1.16.2` release and early-access `1.16.3` Catalyst builds via `minAppVersion: "1.16.2"`, so Catalyst supporters and standard desktop/mobile users alike receive the latest `v1.2.3` stylesheet automatically.
+- **Universal Enchanted Shelves (`00` – `11`)** — Shelf palettes now match any folder prefixed `00 ` through `11 ` either at the vault root or one level inside a parent library folder, regardless of how you name your shelves.
+- **Obsidian `1.16.2` Embedded Community Pages** — Frost-rimmed selected cards, smooth hover states, and clean headers across the new in-Settings Themes and Plugins browsers, overflow action headers, and stacked notices.
+- **Extended `Iconic` Polish** — Unified color inheritance across both minimal and sidekick icon layouts, plus crisp readable icon-picker tooltips in *Frozen Ice* Light Mode.
+
+---
+
+*Built upon the storied foundations of Fancy-a-Story and reimagined as a Nordic winter sanctuary by [Sto3IV](https://github.com/Sto3IV).*
