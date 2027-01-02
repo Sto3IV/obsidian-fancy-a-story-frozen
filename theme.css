@@ -310,13 +310,13 @@
     border-color: #5e81ac;
 }
 
-/* --- INJECTED FROZEN KINGDOM SNIPPET (v1.2.3 - Obsidian 1.16.2+ Native Settings, Community Browser & Iconic Polish) --- */
+/* --- INJECTED FROZEN KINGDOM SNIPPET (v1.2.4 - Per-Button Hover Isolation, Full-Height Dividers & Zero-Overlap Opaque Borders) --- */
 /*
- * Frozen Kingdom v1.2.3 (Requires Obsidian 1.16.2+)
+ * Frozen Kingdom v1.2.4 (Requires Obsidian 1.16.2+)
  * - Deep Polar Night luminance (Catppuccin-calibrated brightness, pure Arctic Nord hue)
  * - Obsidian 1.15+/1.16+ 6-color Nord Aurora Highlights (WCAG AAA across Dark & Light)
  * - Monolithic segmented .stepper controls & calibrated Pele diagram engine (--mermaid-* / .pele-*)
- * - Crisp, light micro-animations & sharp 0px compact left navigation
+ * - Crisp, light micro-animations, individual button hover & sharp 0px compact left navigation
  * - 12-Shelf Arctic & Aurora Palette Registry (00–11) & Adaptive Depth Gradient Engine
  */
 
@@ -417,11 +417,20 @@ body.theme-dark {
     --tab-container-background: #141820;
     --tab-background-active: #1b2029;
     --status-bar-background: #11151c;
-    --divider-color: rgba(136, 192, 208, 0.10);
-    --divider-color-hover: rgba(136, 192, 208, 0.45);
+    --divider-color: #202932;
+    --divider-color-hover: #4c7384;
     --divider-width: 1px;
     --divider-width-hover: 2px;
-    --sidedock-inset-border-color: rgba(136, 192, 208, 0.10);
+    --divider-vertical-height: 100%;
+    --sidedock-inset-border-color: #202932;
+    --status-bar-border-color: #202932;
+    --icon-color: #8b99b0;
+    --icon-color-hover: #d8e2f0;
+    --icon-color-active: #7cb6c7;
+    --icon-color-focused: #d8e2f0;
+    --icon-opacity: 0.72;
+    --icon-opacity-inactive: 0.62;
+    --icon-opacity-hover: 1;
     --background-modifier-form-field: rgba(15, 18, 24, 0.68);
     --background-modifier-form-field-highlighted: rgba(20, 24, 32, 0.90);
     --background-modifier-hover: rgba(136, 192, 208, 0.08);
@@ -507,16 +516,28 @@ body.theme-light {
     --color-rainbow-9: #4B6B8A;
     --color-rainbow-10: #826E96;
     --code-background: rgba(46, 52, 64, 0.06);
-    --icon-color: #434c5e;
-    --icon-opacity: 0.85;
-    --icon-color-hover: #2e3440;
+    --ribbon-background: #dce2ec;
+    --ribbon-background-collapsed: #e5e9f0;
+    --divider-color: #cfd7e3;
+    --divider-color-hover: #7c97b3;
+    --divider-width: 1px;
+    --divider-width-hover: 2px;
+    --divider-vertical-height: 100%;
+    --sidedock-inset-border-color: #cfd7e3;
+    --status-bar-border-color: #cfd7e3;
+    --icon-color: #4c566a;
+    --icon-opacity: 0.78;
+    --icon-opacity-inactive: 0.72;
+    --icon-color-hover: #1e2430;
+    --icon-color-active: #5e81ac;
+    --icon-color-focused: #2e3440;
     --icon-opacity-hover: 1;
     --background-modifier-form-field: rgba(236, 239, 244, 0.7);
     --background-modifier-form-field-highlighted: rgba(229, 233, 240, 0.8);
     --interactive-normal: #e5e9f0;
     --interactive-hover: #d8dee9;
-    --background-modifier-border: #d8dee9;
-    --background-modifier-border-hover: #cdd4e1;
+    --background-modifier-border: #cfd7e3;
+    --background-modifier-border-hover: #bcc7d8;
     --background-modifier-border-focus: #5e81ac;
     --nav-item-color: #5B7586;
     --nav-item-color-hover: #2E4559;
@@ -525,12 +546,12 @@ body.theme-light {
 
 :root:not(#fk1):not(#fk2) body.theme-light .workspace-ribbon .clickable-icon,
 :root:not(#fk1):not(#fk2) body.theme-light .clickable-icon {
-    color: #434c5e;
-    opacity: 0.85;
+    color: var(--icon-color);
+    opacity: 1;
 }
 :root:not(#fk1):not(#fk2) body.theme-light .workspace-ribbon .clickable-icon:hover,
 :root:not(#fk1):not(#fk2) body.theme-light .clickable-icon:hover {
-    color: #2e3440;
+    color: var(--icon-color-hover);
     opacity: 1;
 }
 :root:not(#fk1):not(#fk2) body.theme-light .nav-file-title,
@@ -892,7 +913,8 @@ body.theme-dark .mermaid .pele.pele-zoom {
 }
 :root:not(#fk1):not(#fk2) body.theme-dark .mermaid .pele.pele-zoom {
     background: rgba(20, 24, 32, 0.86);
-    border: 1px solid rgba(136, 192, 208, 0.22);
+    background-clip: padding-box;
+    border: 1px solid #293846;
     border-radius: 6px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.28);
 }
@@ -902,7 +924,8 @@ body.theme-light .mermaid .pele.pele-zoom {
 }
 :root:not(#fk1):not(#fk2) body.theme-light .mermaid .pele.pele-zoom {
     background: rgba(236, 239, 244, 0.88);
-    border: 1px solid rgba(94, 129, 172, 0.26);
+    background-clip: padding-box;
+    border: 1px solid #bcc9db;
     border-radius: 6px;
     box-shadow: 0 3px 10px rgba(46, 52, 64, 0.10);
 }
@@ -966,9 +989,15 @@ body {
 :root:not(#fk1):not(#fk2) body .mod-cta,
 :root:not(#fk1):not(#fk2) body .setting-item-control button:not(.clickable-icon, .stepper-button) {
     border-radius: var(--button-radius);
-    transition: filter 120ms var(--anim-motion-swing), box-shadow 120ms var(--anim-motion-swing), background-color 120ms var(--anim-motion-swing);
+    background-clip: padding-box;
+    transition: filter 120ms var(--anim-motion-swing), box-shadow 120ms var(--anim-motion-swing), background-color 120ms var(--anim-motion-swing), border-color 120ms var(--anim-motion-swing);
     box-shadow: 0 1px 2px rgba(0, 0, 0, 0.12);
-    border: 1px solid rgba(136, 192, 208, 0.16);
+    border: 1px solid #25313e;
+}
+:root:not(#fk1):not(#fk2) body.theme-light button:not(.clickable-icon, .stepper-button, .pele-zoom button, .nav-action-button, .document-search-close-button, .view-action, .calendar-button),
+:root:not(#fk1):not(#fk2) body.theme-light .setting-item-control button:not(.clickable-icon, .stepper-button):not(.mod-cta) {
+    border-color: #c5d0df;
+    box-shadow: 0 1px 2px rgba(46, 52, 64, 0.08);
 }
 :root:not(#fk1):not(#fk2) body button:not(.clickable-icon, .stepper-button, .pele-zoom button, .nav-action-button, .document-search-close-button, .view-action, .calendar-button):hover,
 :root:not(#fk1):not(#fk2) body .mod-cta:hover,
@@ -982,12 +1011,13 @@ body .stepper {
 }
 :root:not(#fk1):not(#fk2) body .stepper {
     border-radius: var(--stepper-radius, var(--button-radius));
-    border: 1px solid rgba(136, 192, 208, 0.18);
+    background-clip: padding-box;
+    border: 1px solid #283543;
     box-shadow: 0 1px 2px rgba(0, 0, 0, 0.14);
     background-color: var(--stepper-background, var(--interactive-normal));
 }
 :root:not(#fk1):not(#fk2) body.theme-light .stepper {
-    border-color: var(--background-modifier-border-hover);
+    border-color: #c2cede;
     box-shadow: 0 1px 2px rgba(46, 52, 64, 0.08);
 }
 :root:not(#fk1):not(#fk2) body .stepper::after {
@@ -1012,28 +1042,78 @@ body .stepper {
     box-shadow: inset 0 0 0 2px var(--background-modifier-border-focus);
 }
 :root:not(#fk1):not(#fk2) body.theme-dark .stepper .stepper-button + .stepper-button::before {
-    background-color: rgba(136, 192, 208, 0.18);
+    background-color: #283543;
 }
 :root:not(#fk1):not(#fk2) body.theme-light .stepper .stepper-button + .stepper-button::before {
-    background-color: rgba(76, 86, 106, 0.18);
+    background-color: #c2cede;
 }
 
-:root:not(#fk1):not(#fk2) body input[type="text"],
-:root:not(#fk1):not(#fk2) body input[type="search"],
-:root:not(#fk1):not(#fk2) body input[type="password"],
-:root:not(#fk1):not(#fk2) body select,
-:root:not(#fk1):not(#fk2) body .dropdown {
+:root:not(#fk1):not(#fk2) body :is(
+    input[type="text"],
+    input[type="search"]:not(.combobox .search-input-container input, .bases-toolbar-menu-container .search-input-container input),
+    input[type="password"],
+    input[type="email"],
+    input[type="number"],
+    textarea,
+    select,
+    .dropdown
+) {
     border-radius: var(--input-radius);
+    background-clip: padding-box;
     transition: border-color 120ms var(--anim-motion-swing), box-shadow 120ms var(--anim-motion-swing);
-    border: 1px solid rgba(136, 192, 208, 0.16);
+    border: 1px solid #25313e;
 }
-:root:not(#fk1):not(#fk2) body input[type="text"]:focus,
-:root:not(#fk1):not(#fk2) body input[type="search"]:focus,
-:root:not(#fk1):not(#fk2) body input[type="password"]:focus,
-:root:not(#fk1):not(#fk2) body select:focus,
-:root:not(#fk1):not(#fk2) body .dropdown:focus {
+:root:not(#fk1):not(#fk2) body.theme-light :is(
+    input[type="text"],
+    input[type="search"]:not(.combobox .search-input-container input, .bases-toolbar-menu-container .search-input-container input),
+    input[type="password"],
+    input[type="email"],
+    input[type="number"],
+    textarea,
+    select,
+    .dropdown
+) {
+    border-color: #c5d0df;
+}
+:root:not(#fk1):not(#fk2) body.theme-dark :is(
+    input[type="text"],
+    input[type="search"]:not(.combobox .search-input-container input, .bases-toolbar-menu-container .search-input-container input),
+    input[type="password"],
+    input[type="email"],
+    input[type="number"],
+    textarea,
+    select,
+    .dropdown
+):where(:not(:disabled)):hover:not(:focus) {
+    border-color: #324354;
+}
+:root:not(#fk1):not(#fk2) body.theme-light :is(
+    input[type="text"],
+    input[type="search"]:not(.combobox .search-input-container input, .bases-toolbar-menu-container .search-input-container input),
+    input[type="password"],
+    input[type="email"],
+    input[type="number"],
+    textarea,
+    select,
+    .dropdown
+):where(:not(:disabled)):hover:not(:focus) {
+    border-color: #aebdd1;
+}
+:root:not(#fk1):not(#fk2) body :is(
+    input[type="text"],
+    input[type="search"]:not(.combobox .search-input-container input, .bases-toolbar-menu-container .search-input-container input),
+    input[type="password"],
+    input[type="email"],
+    input[type="number"],
+    textarea,
+    select,
+    .dropdown
+):focus {
     box-shadow: 0 0 0 2px rgba(76, 134, 155, 0.30);
     border-color: var(--interactive-accent);
+}
+:root:not(#fk1):not(#fk2) body .status-bar {
+    background-clip: padding-box;
 }
 
 :root:not(#fk1):not(#fk2) .clickable-icon,
@@ -1049,14 +1129,101 @@ body .stepper {
 }
 
 /* ==========================================================================
-   5. COMPACT LEFT NAVIGATION, THIN HAIRLINES & SHARP LEFT CORNERS
+   5. COMPACT LEFT NAVIGATION, FULL-HEIGHT OPAQUE DIVIDERS & PER-BUTTON HOVER
    ========================================================================== */
 :root:not(#fk1):not(#fk2) body {
     --workspace-gap: 0px;
+    --divider-vertical-height: 100%;
 }
 :root:not(#fk1):not(#fk2) .workspace,
 :root:not(#fk1):not(#fk2) .workspace-split {
     gap: 0px;
+}
+
+/* Extend vertical split & sidedock dividers seamlessly to the very top (y = 0) across Native & Hidden frames */
+:root:not(#fk1):not(#fk2) .workspace-split.mod-primary-split > .workspace-leaf-resize-handle,
+:root:not(#fk1):not(#fk2) .workspace-split.mod-secondary-split > .workspace-leaf-resize-handle,
+:root:not(#fk1):not(#fk2) .workspace-split.mod-vertical > * > .workspace-leaf-resize-handle {
+    top: 0;
+    bottom: 0;
+    height: 100%;
+}
+:root:not(#fk1):not(#fk2) .mod-sidedock.workspace-split.mod-horizontal > * > .workspace-leaf-resize-handle {
+    left: 0;
+    right: 0;
+    width: 100%;
+}
+
+/* Isolate hover highlighting strictly to the hovered button itself (neutralize container-wide icon lighting) */
+:root:not(#fk1):not(#fk2) body.theme-dark :is(
+    .workspace-ribbon,
+    .workspace-ribbon:hover,
+    .workspace-tab-header-container,
+    .workspace-tab-header-container:hover,
+    .mod-sidedock .workspace-tab-header-container,
+    .mod-sidedock .workspace-tab-header-container:hover,
+    .workspace-sidedock-vault-profile,
+    .workspace-sidedock-vault-profile:hover,
+    .nav-header,
+    .nav-header:hover,
+    .view-header,
+    .view-header:hover,
+    .titlebar,
+    .titlebar:hover
+) {
+    --icon-opacity: 0.62;
+    --icon-opacity-hover: 1;
+    --icon-color: #8b99b0;
+    --icon-color-hover: #d8e2f0;
+}
+:root:not(#fk1):not(#fk2) body.theme-light :is(
+    .workspace-ribbon,
+    .workspace-ribbon:hover,
+    .workspace-tab-header-container,
+    .workspace-tab-header-container:hover,
+    .mod-sidedock .workspace-tab-header-container,
+    .mod-sidedock .workspace-tab-header-container:hover,
+    .workspace-sidedock-vault-profile,
+    .workspace-sidedock-vault-profile:hover,
+    .nav-header,
+    .nav-header:hover,
+    .view-header,
+    .view-header:hover,
+    .titlebar,
+    .titlebar:hover
+) {
+    --icon-opacity: 0.72;
+    --icon-opacity-hover: 1;
+    --icon-color: #4c566a;
+    --icon-color-hover: #1e2430;
+}
+:root:not(#fk1):not(#fk2) body.fas-workspace-foreground-no-fading :is(
+    .workspace-ribbon,
+    .workspace-ribbon:hover,
+    .workspace-tab-header-container,
+    .workspace-tab-header-container:hover,
+    .mod-sidedock .workspace-tab-header-container,
+    .mod-sidedock .workspace-tab-header-container:hover,
+    .workspace-sidedock-vault-profile,
+    .workspace-sidedock-vault-profile:hover
+) {
+    --icon-opacity: 0.85;
+}
+:root:not(#fk1):not(#fk2) .mod-root .workspace-tab-header.is-active .workspace-tab-header-inner-icon {
+    opacity: 0.9;
+    color: currentColor;
+}
+:root:not(#fk1):not(#fk2) .workspace-tab-header-inner-close-button,
+:root:not(#fk1):not(#fk2) .workspace-tab-header:hover .workspace-tab-header-inner-close-button {
+    opacity: 0.62;
+    color: var(--icon-color);
+}
+:root:not(#fk1):not(#fk2) .workspace-tab-header-inner-close-button:hover,
+:root:not(#fk1):not(#fk2) .workspace-tab-header:hover .workspace-tab-header-inner-close-button:hover,
+:root:not(#fk1):not(#fk2) .workspace-tab-header.is-active .workspace-tab-header-inner-close-button:hover {
+    opacity: 1;
+    color: var(--icon-color-hover);
+    background-color: var(--background-modifier-hover);
 }
 
 .mod-left-split,
@@ -1179,24 +1346,74 @@ body.theme-dark .mod-sidedock .workspace-leaf {
 :root:not(#fk1):not(#fk2) .workspace-ribbon .sidebar-toggle-button .clickable-icon:hover {
     background-color: var(--background-modifier-hover);
 }
+:root:not(#fk1):not(#fk2) body.theme-light .workspace-ribbon.mod-primary,
+:root:not(#fk1):not(#fk2) body.theme-light .workspace-ribbon.mod-left,
+:root:not(#fk1):not(#fk2) body.theme-light.is-focused .workspace-ribbon.mod-primary,
+:root:not(#fk1):not(#fk2) body.theme-light.is-focused .workspace-ribbon.mod-left {
+    --titlebar-background: var(--ribbon-background, #dce2ec);
+    --titlebar-background-focused: var(--ribbon-background, #dce2ec);
+    background-color: var(--ribbon-background, #dce2ec);
+    border-right: 1px solid #c9d2e0;
+    border-inline-end: 1px solid #c9d2e0;
+    box-sizing: border-box;
+    box-shadow: none;
+}
+:root:not(#fk1):not(#fk2) body.theme-light .workspace-ribbon.mod-primary::before,
+:root:not(#fk1):not(#fk2) body.theme-light .workspace-ribbon.mod-primary:before,
+:root:not(#fk1):not(#fk2) body.theme-light .workspace-ribbon.mod-left::before,
+:root:not(#fk1):not(#fk2) body.theme-light .workspace-ribbon.mod-left:before {
+    background-color: var(--ribbon-background, #dce2ec);
+    border-bottom: none;
+    border-right: 1px solid #c9d2e0;
+    border-inline-end: 1px solid #c9d2e0;
+    width: var(--ribbon-width);
+    box-sizing: border-box;
+    box-shadow: none;
+}
+:root:not(#fk1):not(#fk2) body.theme-light .workspace-ribbon .sidebar-toggle-button,
+:root:not(#fk1):not(#fk2) body.theme-light.is-focused .workspace-ribbon .sidebar-toggle-button {
+    --titlebar-background: transparent;
+    --titlebar-background-focused: transparent;
+    background-color: transparent;
+    border-bottom: none;
+    border-right: none;
+    border-inline-end: none;
+    box-shadow: none;
+}
 :root:not(#fk1):not(#fk2) body.theme-dark .mod-left-split .workspace-tab-header-container {
-    border-bottom: 1px solid rgba(136, 192, 208, 0.09);
+    border-bottom: 1px solid #1e2730;
+    min-height: 34px;
+    height: 34px;
+}
+:root:not(#fk1):not(#fk2) body.theme-light .mod-left-split .workspace-tab-header-container {
+    border-bottom: 1px solid #cfd7e3;
     min-height: 34px;
     height: 34px;
 }
 :root:not(#fk1):not(#fk2) body.theme-dark .mod-left-split .workspace-tab-header.is-active {
     box-shadow: inset 0 -2px 0 rgba(124, 182, 199, 0.65);
 }
-:root:not(#fk1):not(#fk2) body.theme-dark .mod-left-split .nav-header:not(.mod-no-buttons) {
+:root:not(#fk1):not(#fk2) body.theme-dark .mod-left-split .nav-header:not(.mod-no-buttons),
+:root:not(#fk1):not(#fk2) body.theme-dark .mod-right-split .nav-header:not(.mod-no-buttons) {
     padding: 4px 6px;
-    border-bottom: 1px solid rgba(136, 192, 208, 0.07);
+    border-bottom: 1px solid #1d252e;
 }
-:root:not(#fk1):not(#fk2) body .mod-left-split .nav-header.mod-no-buttons {
+:root:not(#fk1):not(#fk2) body.theme-light .mod-left-split .nav-header:not(.mod-no-buttons),
+:root:not(#fk1):not(#fk2) body.theme-light .mod-right-split .nav-header:not(.mod-no-buttons) {
+    padding: 4px 6px;
+    border-bottom: 1px solid #d3dbe7;
+}
+:root:not(#fk1):not(#fk2) body .mod-left-split .nav-header.mod-no-buttons,
+:root:not(#fk1):not(#fk2) body .mod-right-split .nav-header.mod-no-buttons {
     padding: 0 6px;
     border-bottom: none;
 }
 :root:not(#fk1):not(#fk2) body.theme-dark .mod-left-split .workspace-sidedock-vault-profile {
-    border-top: 1px solid rgba(136, 192, 208, 0.09);
+    border-top: 1px solid #1e2730;
+    padding: 4px 8px;
+}
+:root:not(#fk1):not(#fk2) body.theme-light .mod-left-split .workspace-sidedock-vault-profile {
+    border-top: 1px solid #cfd7e3;
     padding: 4px 8px;
 }
 
@@ -1257,8 +1474,18 @@ body.theme-dark .mod-sidedock .workspace-leaf {
 /* Clean sharp tag badges (CLASS, JAVA, TXT, BASE) */
 :root:not(#fk1):not(#fk2) body.theme-dark .nav-file-tag {
     background-color: rgba(136, 192, 208, 0.08);
+    background-clip: padding-box;
     color: var(--text-muted);
-    border: 1px solid rgba(136, 192, 208, 0.16);
+    border: 1px solid #263340;
+    font-size: 9.5px;
+    padding: 0 4px;
+    line-height: 1.4;
+}
+:root:not(#fk1):not(#fk2) body.theme-light .nav-file-tag {
+    background-color: rgba(94, 129, 172, 0.09);
+    background-clip: padding-box;
+    color: var(--text-muted);
+    border: 1px solid #c4cfde;
     font-size: 9.5px;
     padding: 0 4px;
     line-height: 1.4;
@@ -2506,15 +2733,17 @@ body.theme-light .nav-files-container > div > .nav-folder > .nav-folder-children
 
 :root:not(#fk1):not(#fk2) body.theme-dark .notice:not(.mod-native) {
     background-color: #161b24;
+    background-clip: padding-box;
     color: var(--text-normal);
-    border: 1px solid rgba(136, 192, 208, 0.24);
+    border: 1px solid #2c3c4b;
     border-radius: var(--radius-m);
     box-shadow: 0 6px 18px rgba(0, 0, 0, 0.36);
 }
 :root:not(#fk1):not(#fk2) body.theme-light .notice:not(.mod-native) {
     background-color: #2e3440;
+    background-clip: padding-box;
     color: #eceff4;
-    border: 1px solid rgba(136, 192, 208, 0.28);
+    border: 1px solid #455568;
     border-radius: var(--radius-m);
     box-shadow: 0 6px 16px rgba(46, 52, 64, 0.20);
 }

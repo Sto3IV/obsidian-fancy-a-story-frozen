@@ -89,16 +89,17 @@ Frozen Kingdom automatically delivers the right stylesheet for your version of O
 
 | Theme Release | Target Obsidian Version | Notes |
 | :---: | :---: | :--- |
-| **`v1.2.3`** | **Obsidian `1.16.2+` & `1.16.3` Catalyst** | Full support for both public `1.16.2` and `1.16.3+` Catalyst builds — embedded Settings Community pages, dual-mode `Iconic` tinting, and universal `00`–`11` shelf matching |
+| **`v1.2.4`** | **Obsidian `1.16.2+` & `1.16.3` Catalyst** | Precision per-button hover lighting, full-height continuous panel dividers (`y = 0`), zero alpha-overlap corner hairlines, plus full `1.16.2+` & `1.16.3` Catalyst support |
+| **`v1.2.3`** | **Obsidian `1.16.2+` & `1.16.3` Catalyst** | Embedded Settings Community pages, dual-mode `Iconic` tinting, and universal `00`–`11` shelf matching |
 | **`v1.2.2`** | **Obsidian `1.16.0 – 1.16.1`** | Automatic fallback with Nord Aurora multi-color highlights, frosted Pele diagrams, and zero-`:has()` fast selector engine |
 | **`v1.2.0`** | **Obsidian `1.15.1 – 1.15.x`** | Automatic fallback with Deep Polar Night surfaces and adaptive 250-item folder gradients |
 
-### What's New in `v1.2.3`
+### What's New in `v1.2.4`
 
-- **Public `1.16.2` & `1.16.3+` Catalyst Ready** — Verified across both the public `1.16.2` release and early-access `1.16.3` Catalyst builds via `minAppVersion: "1.16.2"`, so Catalyst supporters and standard desktop/mobile users alike receive the latest `v1.2.3` stylesheet automatically.
-- **Universal Enchanted Shelves (`00` – `11`)** — Shelf palettes now match any folder prefixed `00 ` through `11 ` either at the vault root or one level inside a parent library folder, regardless of how you name your shelves.
-- **Obsidian `1.16.2` Embedded Community Pages** — Frost-rimmed selected cards, smooth hover states, and clean headers across the new in-Settings Themes and Plugins browsers, overflow action headers, and stacked notices.
-- **Extended `Iconic` Polish** — Unified color inheritance across both minimal and sidekick icon layouts, plus crisp readable icon-picker tooltips in *Frozen Ice* Light Mode.
+- **Precision Per-Button Hover** — Ribbon, tab-bar, and header icons now light up exclusively when hovering the specific button under your cursor rather than illuminating the entire bar at once.
+- **Full-Height Continuous Dividers** — Vertical panel dividers extend seamlessly all the way to the top edge across both native and hidden window frames without leaving an unbordered header step.
+- **Crisp Opaque Hairlines (Zero Corner Dots)** — Structural dividers and control borders use pre-composited opaque tones with `padding-box` clipping in both *Deep Polar Night* and *Frozen Ice*, eliminating bright alpha-stacking dots at border intersections and corners.
+- **Public `1.16.2` & `1.16.3+` Catalyst Ready** — Verified across both the public `1.16.2` release and `1.16.3` Catalyst builds via `minAppVersion: "1.16.2"`, alongside universal `00`–`11` shelves, embedded Settings Community pages, and dual-mode `Iconic` tinting.
 
 ---
 
